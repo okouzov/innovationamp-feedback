@@ -571,3 +571,38 @@ body { transition: background-color .3s ease, color .3s ease; }
 @media (prefers-reduced-motion: reduce) {
   .edu * { animation: none !important; }
 }
+
+/* ============================================================
+   Лога на финансирането (ЕС / програма / проект)
+   Логата са правени за бял фон, затова стоят върху бяло
+   и в двете теми.
+   ============================================================ */
+.funding-strip {
+  background: #ffffff;
+  border-bottom: 1px solid rgba(20, 26, 58, 0.10);
+  display: flex; justify-content: center; align-items: center;
+  padding: 7px 16px;
+}
+.funding-strip img { display: block; height: 34px; width: auto; max-width: 100%; }
+
+.foot { padding: 10px 0 34px; }
+.funding {
+  display: flex; align-items: center; gap: 18px; text-align: left;
+  padding: 14px 18px; border-radius: 16px;
+  border: 1px solid var(--line); background: rgba(var(--tint), 0.03);
+}
+.funding-logos {
+  flex: none; display: flex; align-items: center; gap: 14px;
+  background: #ffffff; border-radius: 12px; padding: 8px 12px;
+}
+.funding-logos img { display: block; width: auto; }
+.funding-logos img:first-child { height: 26px; }
+.funding-logos img:last-child  { height: 38px; }
+.funding-text { font-size: 12px; line-height: 1.5; color: var(--muted); margin: 0; }
+.foot-note { margin-top: 14px; font-size: 12.5px; color: var(--muted); }
+
+@media (max-width: 720px) {
+  .funding-strip { padding: 6px 12px; }
+  .funding-strip img { height: 28px; }
+  .funding { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
